@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <labels>
+        <label>
+          <name>cardboard_box</name>
+          <type>rectangle</type>
+          <attributes />
+        </label>
+        <label>
+          <name>padded_envelope</name>
+          <type>rectangle</type>
+          <attributes />
+        </label>
+        <label>
+          <name>poly_mailer</name>
+          <type>rectangle</type>
+          <attributes />
+        </label>
+        <label>
+          <name>shipping_tube</name>
+          <type>rectangle</type>
+          <attributes />
+        </label>
+        <label>
+          <name>plastic_tote</name>
+          <type>rectangle</type>
+          <attributes />
+        </label>
+      </labels>
+    </task>
+  </meta>
+  <image id="0" name="qm_parcels_000352.jpg" width="640" height="640">
+    <box label="padded_envelope" source="auto" occluded="0" xtl="271.13" ytl="290.91" xbr="359.68" ybr="337.62" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="346.66" ytl="234.00" xbr="367.57" ybr="280.07" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="276.69" ytl="263.58" xbr="341.25" ybr="298.93" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="187.17" ytl="303.61" xbr="261.83" ybr="345.41" z_order="0" />
+  </image>
+  <image id="1" name="qm_parcels_000464.jpg" width="640" height="640">
+    <box label="poly_mailer" source="auto" occluded="0" xtl="369.87" ytl="269.52" xbr="422.53" ybr="314.67" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="253.16" ytl="243.41" xbr="326.99" ybr="280.81" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="365.01" ytl="196.64" xbr="390.80" ybr="240.19" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="127.33" ytl="308.29" xbr="226.83" ybr="360.77" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="315.02" ytl="356.78" xbr="372.11" ybr="403.81" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="397.94" ytl="304.51" xbr="490.95" ybr="357.14" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="167.20" ytl="323.64" xbr="315.31" ybr="503.78" z_order="0" />
+  </image>
+  <image id="2" name="qm_parcels_000736.jpg" width="640" height="640" />
+  <image id="3" name="qm_parcels_000848.jpg" width="640" height="640">
+    <box label="plastic_tote" source="auto" occluded="0" xtl="360.87" ytl="354.38" xbr="427.77" ybr="429.76" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="392.49" ytl="272.78" xbr="423.32" ybr="334.78" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="174.84" ytl="261.30" xbr="266.21" ybr="348.43" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="467.01" ytl="315.34" xbr="487.92" ybr="419.19" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="272.26" ytl="280.62" xbr="329.88" ybr="346.12" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="333.72" ytl="340.14" xbr="380.65" ybr="372.55" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="261.17" ytl="381.89" xbr="339.36" ybr="463.49" z_order="0" />
+  </image>
+  <image id="4" name="qm_parcels_000896.jpg" width="640" height="640">
+    <box label="poly_mailer" source="auto" occluded="0" xtl="248.32" ytl="564.09" xbr="542.82" ybr="640.00" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="415.86" ytl="186.18" xbr="640.00" ybr="388.90" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="247.25" ytl="405.95" xbr="443.48" ybr="589.09" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="3.52" ytl="123.86" xbr="216.93" ybr="298.98" z_order="0" />
+  </image>
+  <image id="5" name="qm_parcels_000944.jpg" width="640" height="640">
+    <box label="plastic_tote" source="auto" occluded="0" xtl="218.67" ytl="279.30" xbr="290.54" ybr="336.51" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="375.13" ytl="294.86" xbr="462.74" ybr="370.90" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="200.95" ytl="314.64" xbr="241.96" ybr="349.67" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="313.58" ytl="272.45" xbr="331.03" ybr="311.56" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="288.50" ytl="380.33" xbr="378.00" ybr="430.44" z_order="0" />
+  </image>
+  <image id="6" name="qm_parcels_001168.jpg" width="640" height="640">
+    <box label="poly_mailer" source="auto" occluded="0" xtl="233.16" ytl="307.40" xbr="384.64" ybr="350.50" z_order="0" />
+  </image>
+  <image id="7" name="qm_parcels_001360.jpg" width="640" height="640" />
+  <image id="8" name="qm_parcels_001392.jpg" width="640" height="640">
+    <box label="shipping_tube" source="auto" occluded="0" xtl="21.24" ytl="155.27" xbr="295.81" ybr="194.21" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="304.96" ytl="107.67" xbr="380.57" ybr="194.56" z_order="0" />
+  </image>
+  <image id="9" name="qm_parcels_001520.jpg" width="640" height="640">
+    <box label="shipping_tube" source="auto" occluded="0" xtl="183.38" ytl="291.74" xbr="386.09" ybr="430.06" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="413.36" ytl="302.32" xbr="528.01" ybr="365.21" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="247.64" ytl="227.41" xbr="363.77" ybr="279.39" z_order="0" />
+  </image>
+  <image id="10" name="qm_parcels_001664.jpg" width="640" height="640">
+    <box label="plastic_tote" source="auto" occluded="0" xtl="525.69" ytl="287.69" xbr="640.00" ybr="426.11" z_order="0" />
+  </image>
+  <image id="11" name="qm_parcels_002144.jpg" width="640" height="640">
+    <box label="shipping_tube" source="auto" occluded="0" xtl="34.38" ytl="313.65" xbr="104.13" ybr="454.46" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="396.75" ytl="287.07" xbr="472.25" ybr="326.91" z_order="0" />
+  </image>
+  <image id="12" name="qm_parcels_002240.jpg" width="640" height="640">
+    <box label="poly_mailer" source="auto" occluded="0" xtl="168.35" ytl="312.71" xbr="243.01" ybr="357.72" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="344.92" ytl="262.03" xbr="513.55" ybr="376.94" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="125.11" ytl="378.57" xbr="422.04" ybr="460.52" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="339.75" ytl="252.29" xbr="395.51" ybr="277.83" z_order="0" />
+  </image>
+  <image id="13" name="qm_parcels_002320.jpg" width="640" height="640">
+    <box label="plastic_tote" source="auto" occluded="0" xtl="271.92" ytl="148.60" xbr="387.30" ybr="256.09" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="72.23" ytl="348.45" xbr="167.60" ybr="480.92" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="524.30" ytl="139.39" xbr="640.00" ybr="230.65" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="159.70" ytl="420.06" xbr="397.09" ybr="640.00" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="451.89" ytl="197.37" xbr="640.00" ybr="354.02" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="359.22" ytl="229.96" xbr="473.66" ybr="307.48" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="0.00" ytl="484.62" xbr="130.42" ybr="640.00" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="332.24" ytl="307.80" xbr="415.76" ybr="452.77" z_order="0" />
+  </image>
+  <image id="14" name="qm_parcels_002336.jpg" width="640" height="640">
+    <box label="plastic_tote" source="auto" occluded="0" xtl="234.39" ytl="263.36" xbr="374.02" ybr="350.44" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="390.22" ytl="323.30" xbr="512.93" ybr="425.68" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="456.30" ytl="350.55" xbr="554.43" ybr="382.79" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="346.52" ytl="254.47" xbr="471.57" ybr="337.45" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="535.41" ytl="324.19" xbr="639.31" ybr="355.18" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="59.38" ytl="354.91" xbr="144.19" ybr="393.66" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="174.64" ytl="337.54" xbr="360.76" ybr="445.70" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="65.57" ytl="276.64" xbr="181.50" ybr="351.16" z_order="0" />
+  </image>
+  <image id="15" name="qm_parcels_002928.jpg" width="640" height="640">
+    <box label="cardboard_box" source="auto" occluded="0" xtl="390.07" ytl="254.35" xbr="466.53" ybr="335.40" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="133.09" ytl="258.80" xbr="287.34" ybr="381.90" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="406.07" ytl="361.10" xbr="530.19" ybr="426.36" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="23.15" ytl="351.53" xbr="159.29" ybr="398.86" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="0.00" ytl="304.32" xbr="75.80" ybr="433.96" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="0.00" ytl="351.42" xbr="40.67" ybr="392.82" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="40.54" ytl="234.74" xbr="140.90" ybr="320.11" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="310.49" ytl="329.74" xbr="404.25" ybr="379.81" z_order="0" />
+  </image>
+  <image id="16" name="qm_parcels_002992.jpg" width="640" height="640">
+    <box label="poly_mailer" source="auto" occluded="0" xtl="153.48" ytl="299.75" xbr="197.16" ybr="339.90" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="213.46" ytl="365.07" xbr="311.99" ybr="455.54" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="282.85" ytl="287.14" xbr="333.91" ybr="358.85" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="358.54" ytl="326.70" xbr="434.71" ybr="386.60" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="374.03" ytl="236.81" xbr="438.07" ybr="311.02" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="239.92" ytl="241.33" xbr="300.11" ybr="292.53" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="200.66" ytl="302.08" xbr="275.23" ybr="359.32" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="26.36" ytl="388.85" xbr="113.31" ybr="453.30" z_order="0" />
+  </image>
+  <image id="17" name="qm_parcels_003072.jpg" width="640" height="640">
+    <box label="cardboard_box" source="auto" occluded="0" xtl="344.96" ytl="326.69" xbr="412.91" ybr="396.44" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="264.94" ytl="282.40" xbr="303.17" ybr="349.65" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="241.16" ytl="403.99" xbr="289.51" ybr="446.95" z_order="0" />
+  </image>
+  <image id="18" name="qm_parcels_003136.jpg" width="640" height="640">
+    <box label="shipping_tube" source="auto" occluded="0" xtl="43.12" ytl="418.60" xbr="289.71" ybr="473.39" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="125.40" ytl="275.00" xbr="234.54" ybr="347.20" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="481.35" ytl="305.29" xbr="576.60" ybr="353.54" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="292.50" ytl="297.73" xbr="432.66" ybr="401.94" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="472.66" ytl="275.77" xbr="509.69" ybr="315.58" z_order="0" />
+    <box label="padded_envelope" source="auto" occluded="0" xtl="397.62" ytl="274.05" xbr="458.30" ybr="305.11" z_order="0" />
+  </image>
+  <image id="19" name="qm_parcels_003440.jpg" width="640" height="640">
+    <box label="cardboard_box" source="auto" occluded="0" xtl="174.79" ytl="208.02" xbr="297.76" ybr="468.66" z_order="0" />
+  </image>
+  <image id="20" name="qm_parcels_003456.jpg" width="640" height="640">
+    <box label="shipping_tube" source="auto" occluded="0" xtl="0.00" ytl="62.22" xbr="147.49" ybr="178.77" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="329.70" ytl="61.86" xbr="414.57" ybr="204.23" z_order="0" />
+    <box label="cardboard_box" source="auto" occluded="0" xtl="0.00" ytl="150.66" xbr="101.82" ybr="302.70" z_order="0" />
+  </image>
+  <image id="21" name="qm_parcels_003616.jpg" width="640" height="640">
+    <box label="plastic_tote" source="auto" occluded="0" xtl="403.81" ytl="239.17" xbr="552.45" ybr="308.21" z_order="0" />
+  </image>
+  <image id="22" name="qm_parcels_003840.jpg" width="640" height="640" />
+  <image id="23" name="qm_parcels_004384.jpg" width="640" height="640">
+    <box label="plastic_tote" source="auto" occluded="0" xtl="192.39" ytl="39.52" xbr="637.32" ybr="425.28" z_order="0" />
+    <box label="shipping_tube" source="auto" occluded="0" xtl="0.00" ytl="528.22" xbr="516.72" ybr="640.00" z_order="0" />
+    <box label="poly_mailer" source="auto" occluded="0" xtl="0.00" ytl="183.82" xbr="246.92" ybr="313.96" z_order="0" />
+  </image>
+  <image id="24" name="qm_parcels_004768.jpg" width="640" height="640">
+    <box label="shipping_tube" source="auto" occluded="0" xtl="587.53" ytl="217.85" xbr="640.00" ybr="371.51" z_order="0" />
+    <box label="plastic_tote" source="auto" occluded="0" xtl="437.42" ytl="428.72" xbr="603.27" ybr="628.02" z_order="0" />
+  </image>
+</annotations>

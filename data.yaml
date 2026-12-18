@@ -1,0 +1,10 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: cardboard_box
+  1: padded_envelope
+  2: poly_mailer
+  3: shipping_tube
+  4: plastic_tote
